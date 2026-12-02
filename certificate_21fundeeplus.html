@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>เกียรติบัตรฟันสวยยิ้มใส</title>
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Mitr:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef6fd;--panel:#fff;--text:#2b2b3a;--line:#cfe3f5;--accent:#2f9bd9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17202a;--panel:#212c38;--text:#eef3f8;--line:#35475a;--accent:#5bb6ee}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Mali','Sarabun',sans-serif;padding:16px}
+h1{font-family:'Mitr',sans-serif;font-size:1.4rem;margin:0 0 12px;text-align:center}
+.wrap{max-width:980px;margin:auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:14px}
+label{display:grid;gap:4px;font-size:.85rem;font-weight:600}
+input,select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);width:100%}
+.btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+button{font:inherit;font-weight:700;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
+button.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.scroll{overflow-x:auto}
+#cert{container-type:inline-size;width:100%;aspect-ratio:1.25/1;position:relative;background:#fff;color:#2b2b3a;font-family:'Mali','Sarabun',sans-serif;border:2.2cqw solid var(--c1,#cfe8fb);border-radius:3cqw;overflow:hidden;
+display:flex;flex-direction:column;align-items:center;padding:1.8cqw 6cqw;text-align:center}
+#bg{position:absolute;inset:0;pointer-events:none}#bg svg{position:absolute;height:auto;overflow:visible}#cert>*:not(#bg){position:relative;z-index:1}
+.title{font-family:'Mitr',sans-serif;font-size:5.6cqw;color:#5a3a2a;-webkit-text-stroke:.9cqw #fff;paint-order:stroke fill;text-shadow:0 0 0 #2f9bd9,0 .4cqw 0 #8cc8f0;margin:0}
+.sub{font-size:1.9cqw;margin:.3cqw 0 1.2cqw;font-weight:600}
+.row{display:flex;flex-direction:column;align-items:center;gap:2.4cqw;width:100%;justify-content:center}
+.photo{flex:none;margin-top:1cqw;width:21cqw;height:21cqw;border-radius:50%;border:.8cqw solid #f7c948;background:#fff7d6;display:grid;place-items:center;font-size:11cqw;overflow:hidden;box-shadow:0 0 0 .5cqw #fff,0 0 0 1cqw #ffb6c8}
+#pimg{width:100%;height:100%;background:center/cover no-repeat;transform-origin:center}
+.mid{width:100%;min-width:0}
+.name{max-width:75%;margin:0 auto;border:.7cqw solid transparent;border-radius:5cqw;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#ff8a8a,#ffc46b,#8fd36b,#5bb6ee,#a77bdc) border-box;font-family:'Mitr',sans-serif;font-size:3.6cqw;padding:.8cqw 2cqw;min-height:6.5cqw;overflow-wrap:anywhere}
+.desc{font-size:2cqw;line-height:1.6;margin:2cqw 0 0;font-weight:600}
+.tips{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2cqw;width:100%;margin-top:2.6cqw}
+.tip{background:var(--c3,#eaf6ff);border:.3cqw dashed var(--c1,#8cc8f0);border-radius:2cqw;padding:.8cqw .6cqw;font-size:1.35cqw;line-height:1.35;font-weight:600}
+.tip b{display:block;font-size:3cqw;line-height:1.1}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:2cqw;width:100%;font-size:1.8cqw;font-weight:600;padding-bottom:.8cqw}
+.foot span{font-family:'Mitr',sans-serif;font-size:2.6cqw;color:#2f9bd9;letter-spacing:.1cqw}
+.medal{flex:none;width:8.5cqw;height:8.5cqw;border-radius:50%;background:radial-gradient(#ffe680,#f2b705);border:.5cqw solid #e0a200;display:grid;place-items:center;font-size:1.5cqw;font-weight:700;color:#7a4b00}
+.foot .l{text-align:left}.foot .r{text-align:right}
+.note{text-align:center;font-size:.8rem;opacity:.75;margin-top:8px}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🦷 สร้างเกียรติบัตรฟันสวยยิ้มใส</h1>
+<div class="panel">
+ <label>ชื่อเด็ก<input id="in-name" placeholder="เช่น น้องใบเตย" value="น้องใบเตย"></label>
+ <label>รูปภาพเด็ก<input id="in-photo" type="file" accept="image/*"></label>
+ <label>สีธีม<select id="in-col"><option value="sky">ฟ้า</option><option value="pink">ชมพู</option><option value="mint">เขียวมิ้นต์</option><option value="sun">เหลือง</option><option value="lav">ม่วง</option></select></label>
+ 
+ 
+ 
+ <label>ลวดลายพื้นหลัง<select id="in-pat"><option value="dots">จุด</option><option value="stripes">ลายทาง</option><option value="check">ตาราง</option><option value="star">ดาว</option><option value="heart">หัวใจ</option><option value="plain">เรียบ</option></select></label>
+ <label style="grid-column:1/-1;max-width:360px;width:100%;justify-self:center">ซูมรูป<input id="in-zoom" type="range" min="1" max="2.5" step="0.05" value="1"></label>
+</div>
+<div class="btns">
+ <button id="btn-dl">⬇️ บันทึกเป็นรูปภาพ</button>
+</div>
+<div class="scroll">
+<div id="cert">
+ <div id="bg"></div>
+ <h2 class="title">เกียรติบัตรฟันสวยยิ้มใส</h2>
+ <p class="sub">มอบให้สำหรับเด็กเก่งที่ดูแลสุขภาพฟันเป็นอย่างดี</p>
+ <div class="row">
+  <div class="photo" id="photo">😁</div>
+  <div class="mid">
+   <div class="name" id="out-name">น้องใบเตย</div>
+   <p class="desc">ได้รับเกียรติบัตรฉบับนี้เพื่อชื่นชมในความมุ่งมั่นในการแปรงฟันอย่างสม่ำเสมอ ทานอาหารที่มีประโยชน์ และรอยยิ้มที่สดใสแข็งแรงในทุกๆ วัน!</p>
+  </div>
+ </div>
+ <div class="tips">
+  <div class="tip"><b>🪥</b>แปรงฟันเช้า-เย็น นาน 2 นาที</div>
+  <div class="tip"><b>🦷</b><span id="tip-paste"></span></div>
+  <div class="tip"><b>🍎</b>ลดขนมหวานและน้ำหวาน ดื่มน้ำเปล่า</div>
+  <div class="tip"><b>👩‍⚕️</b>พบทันตแพทย์ทุก 6 เดือน</div>
+ </div>
+ <div class="foot">
+  
+  <div class="medal">ยิ้มสดใส</div>
+  <span>😊 21fundeeplus 😊</span>
+  <div class="medal" style="font-size:1.2cqw;line-height:1;white-space:nowrap;text-align:center">ฟันแข็งแรง</div>
+ </div>
+</div>
+</div>
+<p class="note">เด็กเล็กควรมีผู้ปกครองช่วยแปรงฟันให้จนอายุอย่างน้อย 6-7 ปี</p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+var th=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+function fmt(v){if(!v)return '__________';var p=v.split('-');return (+p[2])+' '+th[+p[1]-1]+' '+(+p[0]+543)}
+function upd(){
+ $('out-name').textContent=$('in-name').value.trim()||'[ ใส่ชื่อเด็กตรงนี้ ]';
+
+
+ $('tip-paste').textContent='ยาสีฟันฟลูออไรด์ ปริมาณเท่าเมล็ดข้าวถึงเม็ดถั่วเขียว';
+}
+['in-name'].forEach(function(i){$(i).addEventListener('input',upd)});
+$('in-photo').addEventListener('change',function(e){
+ var f=e.target.files[0];if(!f)return;
+ var r=new FileReader();
+ r.onload=function(){var p=$('photo');p.textContent='';var d=document.createElement('div');d.id='pimg';d.style.backgroundImage='url('+r.result+')';p.appendChild(d);zoom()};
+ r.readAsDataURL(f);
+});
+function zoom(){var e=$('pimg');if(e)e.style.transform='scale('+$('in-zoom').value+')'}
+$('in-zoom').addEventListener('input',zoom);
+function showImg(url){
+ var o=document.createElement('div');o.style.cssText='position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.78);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px';
+ o.innerHTML='<p style="color:#fff;margin:0;text-align:center">กดค้างที่รูป (หรือคลิกขวา) แล้วเลือกบันทึกรูปภาพ</p>';
+ var im=new Image();im.src=url;im.style.cssText='max-width:100%;max-height:70%;border-radius:8px;background:#fff';
+ var b=document.createElement('button');b.textContent='ปิด';b.onclick=function(){o.remove()};
+ o.appendChild(im);o.appendChild(b);document.body.appendChild(o);
+}
+$('btn-dl').onclick=async function(){
+ var btn=$('btn-dl'),t=btn.textContent,c;
+ btn.disabled=true;btn.textContent='กำลังสร้างรูป...';
+ try{
+  var dlP=(window.claude&&claude.use)?claude.use('downloads'):null;
+  if(document.fonts&&document.fonts.ready)await document.fonts.ready;
+  var el=$('cert');
+  c=await html2canvas(el,{scale:2,backgroundColor:'#ffffff',useCORS:true,logging:false,width:el.offsetWidth,height:el.offsetHeight,windowWidth:document.documentElement.clientWidth});
+  var blob=await new Promise(function(r){c.toBlob(r,'image/png')});
+  var dl=null;try{dl=await dlP}catch(x){}
+  if(dl&&blob){await dl.save({filename:'certificate.png',data:blob})}
+  else showImg(c.toDataURL('image/png'));
+ }catch(e){
+  if(e&&e.code==='declined'){}
+  else if(c){showImg(c.toDataURL('image/png'))}
+  else alert('สร้างรูปไม่สำเร็จ: '+((e&&e.message)||e));
+ }finally{btn.disabled=false;btn.textContent=t}
+};
+async function oldDl(){
+ var msg='ไม่สามารถสร้างรูปได้ กรุณาลองอีกครั้ง';
+ try{
+  var c=await html2canvas($('cert'),{scale:2,backgroundColor:'#ffffff'});
+  var blob=await new Promise(function(r){c.toBlob(r,'image/png')});
+  var dl=window.claude&&await claude.use('downloads');
+  if(dl){await dl.save({filename:'certificate.png',data:blob});return}
+  var old=$('fallback');if(old)old.remove();
+  var w=document.createElement('div');w.id='fallback';w.style.cssText='text-align:center;margin-top:12px';
+  w.innerHTML='<p>กดค้างที่รูป (หรือคลิกขวา) เพื่อบันทึก</p>';
+  var im=new Image();im.src=c.toDataURL('image/png');im.style.maxWidth='100%';w.appendChild(im);
+  document.querySelector('.scroll').after(w);
+ }catch(e){if(e&&e.code==='declined')return;alert(msg)}
+};
+var cols={sky:['#cfe8fb','#cfe6f8','#eaf6ff'],pink:['#ffd3e1','#ffd0e0','#fff0f5'],mint:['#c8efd8','#c4ecd6','#eafaf1'],sun:['#ffe9a8','#ffe8a0','#fff8dc'],lav:['#e0d4f7','#e0d5f5','#f3eefc']};
+function svgu(x,c){return 'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40">'+x.replace(/C0/g,c)+'</svg>')+'")'}
+function pat(k,c){
+ if(k==='dots')return ['radial-gradient('+c+' 0.5cqw,transparent 0.55cqw)','2.4cqw 2.4cqw'];
+ if(k==='stripes')return ['repeating-linear-gradient(45deg,'+c+' 0 1cqw,transparent 1cqw 2.4cqw)','auto'];
+ if(k==='check')return ['conic-gradient('+c+' 25%,transparent 0 50%,'+c+' 0 75%,transparent 0)','4cqw 4cqw'];
+ if(k==='star')return [svgu('<polygon fill="C0" points="20,6 23,15 33,15 25,21 28,31 20,25 12,31 15,21 7,15 17,15"/>',c),'4.5cqw 4.5cqw'];
+ if(k==='heart')return [svgu('<path fill="C0" d="M20 32C6 22 6 10 14 10C18 10 20 13 20 15C20 13 22 10 26 10C34 10 34 22 20 32Z"/>',c),'4.5cqw 4.5cqw'];
+ return ['none','auto'];
+}
+function psvg(k,c){
+ var P={
+  dots:['2.4','2.4','','<circle cx="1.2" cy="1.2" r=".5" fill="'+c+'"/>'],
+  stripes:['2.4','2.4',' patternTransform="rotate(45)"','<rect width="1" height="2.4" fill="'+c+'"/>'],
+  check:['8','8','','<rect width="4" height="4" fill="'+c+'"/><rect x="4" y="4" width="4" height="4" fill="'+c+'"/>'],
+  star:['4.5','4.5','','<polygon transform="scale(.1125)" fill="'+c+'" points="20,6 23,15 33,15 25,21 28,31 20,25 12,31 15,21 7,15 17,15"/>'],
+  heart:['4.5','4.5','','<path transform="scale(.1125)" fill="'+c+'" d="M20 32C6 22 6 10 14 10C18 10 20 13 20 15C20 13 22 10 26 10C34 10 34 22 20 32Z"/>']
+ }[k];
+ var s='<svg id="patsvg" viewBox="0 0 100 61" preserveAspectRatio="xMidYMid slice" style="position:absolute;left:0;top:0;width:100%;height:100%">';
+ if(P)s+='<defs><pattern id="pp" width="'+P[0]+'" height="'+P[1]+'" patternUnits="userSpaceOnUse"'+P[2]+'>'+P[3]+'</pattern></defs><rect width="100" height="61" fill="url(#pp)"/>';
+ return s+'</svg>';
+}
+function theme(){
+ var c=cols[$('in-col').value],e=$('cert'),b=$('bg'),o=$('patsvg');
+ e.style.setProperty('--c1',c[0]);e.style.setProperty('--c3',c[2]);
+ if(o)o.remove();b.insertAdjacentHTML('afterbegin',psvg($('in-pat').value,c[1]));
+}
+['in-pat','in-col'].forEach(function(i){$(i).addEventListener('input',theme)});
+function tooth(p){
+ var o='#8cc8f0',k='#3a2a2a',s='stroke="'+o+'" stroke-width="4" fill="none" stroke-linecap="round"';
+ var h=function(x,y){return '<circle cx="'+x+'" cy="'+y+'" r="5.5" fill="#fff" stroke="'+o+'" stroke-width="3"/>'};
+ var cape=p==2?'<path d="M24 40L-6 96L30 84L42 100L50 50Z" fill="#e5484d"/><path d="M76 40L106 96L70 84L58 100L50 50Z" fill="#e5484d"/>':'';
+ var crown=(p==0||p==2||p==5||p==8)?'<path d="M34 16L38 0L46 10L50 -2L54 10L62 0L66 16Z" fill="#f7c948" stroke="#e0a200" stroke-width="2"/>':'';
+ var eyes=p==3?'<path d="M33 43Q38 37 43 43" stroke="'+k+'" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="62" cy="42" r="4.5" fill="'+k+'"/>':'<circle cx="38" cy="42" r="4.5" fill="'+k+'"/><circle cx="62" cy="42" r="4.5" fill="'+k+'"/>';
+ var mouth=(p==1||p==5||p==7)?'<path d="M38 54Q50 74 62 54Z" fill="#e8566b" stroke="'+k+'" stroke-width="2.5" stroke-linejoin="round"/>':'<path d="M40 54Q50 68 60 54" stroke="'+k+'" stroke-width="3" fill="none" stroke-linecap="round"/>';
+ var arms={
+ 0:'<path d="M14 60Q4 68 8 80M86 60Q96 68 92 80" '+s+'/>',
+ 1:'<path d="M14 60Q4 68 8 80" '+s+'/><path d="M86 60Q100 58 98 44" '+s+'/><g transform="rotate(15 98 40)"><rect x="95" y="2" width="6" height="42" rx="3" fill="#ff7aa8"/><rect x="91" y="-6" width="14" height="11" rx="2" fill="#7fd0f5"/></g>'+h(98,44),
+ 2:'<path d="M14 60Q0 54 4 40" '+s+'/>'+h(4,38)+'<path d="M86 60Q96 68 92 80" '+s+'/>',
+ 3:'<path d="M14 60Q4 68 8 80" '+s+'/><path d="M86 60Q102 52 97 36" '+s+'/>'+h(97,33),
+ 4:'<path d="M86 60Q96 68 92 80" '+s+'/><path d="M14 60Q2 64 6 74" '+s+'/><g transform="rotate(-18 6 60)"><rect x="-6" y="46" width="20" height="40" rx="4" fill="#4fc3a1"/><rect x="-3" y="39" width="14" height="8" rx="2" fill="#fff" stroke="#4fc3a1" stroke-width="2"/></g>'+h(6,72),
+ 5:'<path d="M14 60Q0 54 4 40M86 60Q100 54 96 40" '+s+'/>'+h(4,38)+h(96,38),
+ 6:'<path d="M14 60Q2 56 6 42" '+s+'/><path transform="translate(-6 12) scale(.6)" fill="#ff6f91" d="M20 32C6 22 6 10 14 10C18 10 20 13 20 15C20 13 22 10 26 10C34 10 34 22 20 32Z"/>'+h(6,40)+'<path d="M86 60Q96 68 92 80" '+s+'/>',
+ 7:'<path d="M14 60Q0 58 -6 48M86 60Q100 58 106 48" '+s+'/>'+h(-6,47)+h(106,47)+'<text x="88" y="14" font-size="22" fill="#a77bdc">♪</text>',
+ 8:'<path d="M14 60Q4 68 8 80" '+s+'/><path d="M86 60Q100 58 98 46" '+s+'/><rect x="96" y="4" width="4" height="48" rx="2" fill="#c98a4b" transform="rotate(10 98 46)"/><polygon transform="translate(105 2)" fill="#f7c948" stroke="#e0a200" stroke-width="2" points="0,-12 4,-4 13,-4 6,2 9,11 0,5 -9,11 -6,2 -13,-4 -4,-4"/>'+h(98,46),
+ 9:'<path d="M86 60Q96 68 92 80" '+s+'/><path d="M14 60Q2 64 6 74" '+s+'/><circle cx="2" cy="66" r="10" fill="#ff5a5a"/><path d="M2 56Q4 50 9 50" stroke="#4aa84a" stroke-width="3" fill="none" stroke-linecap="round"/>'+h(8,73)
+ };
+ return cape+'<path d="M50 14C30 4 10 14 12 36C14 56 24 66 26 88C27 104 38 108 42 94C45 82 55 82 58 94C62 108 73 104 74 88C76 66 86 56 88 36C90 14 70 4 50 14Z" fill="#fff" stroke="'+o+'" stroke-width="3"/>'+crown+eyes+'<ellipse cx="30" cy="54" rx="6" ry="4" fill="#ffb3c1"/><ellipse cx="70" cy="54" rx="6" ry="4" fill="#ffb3c1"/>'+mouth+arms[p];
+}
+function tooth_old(cr){
+ return '<path d="M50 14C30 4 10 14 12 36C14 56 24 66 26 88C27 104 38 108 42 94C45 82 55 82 58 94C62 108 73 104 74 88C76 66 86 56 88 36C90 14 70 4 50 14Z" fill="#fff" stroke="#8cc8f0" stroke-width="3"/>'+
+ (cr?'<path d="M34 16L38 0L46 10L50 -2L54 10L62 0L66 16Z" fill="#f7c948" stroke="#e0a200" stroke-width="2"/>':'')+
+ '<circle cx="38" cy="42" r="4.5" fill="#3a2a2a"/><circle cx="62" cy="42" r="4.5" fill="#3a2a2a"/><ellipse cx="30" cy="54" rx="6" ry="4" fill="#ffb3c1"/><ellipse cx="70" cy="54" rx="6" ry="4" fill="#ffb3c1"/><path d="M40 54Q50 68 60 54" stroke="#3a2a2a" stroke-width="3" fill="none" stroke-linecap="round"/>';
+}
+var TS=[['left:.4cqw;top:.8cqw',8,-12,1],['right:.4cqw;top:.8cqw',8,12,1],['left:.2cqw;top:24cqw',5.5,8,0],['right:.2cqw;top:24cqw',5.5,-8,0],['left:.4cqw;bottom:.4cqw',8,10,1],['right:.4cqw;bottom:.4cqw',8,-10,1],['left:27cqw;top:.4cqw',4.5,-8,0],['right:27cqw;top:.4cqw',4.5,8,0]];
+var TS=[['left:.4cqw;top:.8cqw',9,-8,1],['right:.4cqw;top:.8cqw',9,8,2],['left:.2cqw;top:25cqw',6,6,3],['right:.2cqw;top:25cqw',6,-6,4],['left:.4cqw;bottom:.4cqw',9,8,5],['right:.4cqw;bottom:.4cqw',9,-8,0],['left:15cqw;top:20cqw',7,-8,8],['right:15cqw;top:20cqw',7,8,9],['left:.2cqw;top:42cqw',6,6,7],['right:.2cqw;top:42cqw',6,-6,6],['left:13cqw;bottom:.6cqw',6.5,-6,0],['right:13cqw;bottom:.6cqw',6.5,6,5]];
+$('bg').innerHTML=TS.map(function(t){return '<svg viewBox="0 -6 100 118" style="'+t[0]+';width:'+t[1]+'cqw;transform:rotate('+t[2]+'deg)">'+tooth(t[3])+'</svg>'}).join('');
+theme();
+
+upd();
+</script>
+</body>
+</html>
